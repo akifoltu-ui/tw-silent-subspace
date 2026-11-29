@@ -2,7 +2,7 @@
   "title": "tw-silent-subspace: reproduction code and Lean 4 formal verification for the silent-subspace dimension theorem",
   "upload_type": "software",
   "creators": [
-    {"name": "Oltulu, Mehmet Akif", "affiliation": "Maovera AI Research, Istanbul", "orcid": "0009-0003-0928-0854"}
+    {"name": "Oltulu, Mehmet Akif", "affiliation": "Independent researcher, Istanbul", "orcid": "0009-0003-0928-0854"}
   ],
   "related_identifiers": [
     {"identifier": "10.5281/zenodo.22730006", "relation": "isSupplementTo", "resource_type": "publication-preprint"}
