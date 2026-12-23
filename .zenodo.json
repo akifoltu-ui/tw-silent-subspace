@@ -2,12 +2,26 @@
   "title": "tw-silent-subspace: reproduction code and Lean 4 formal verification for the silent-subspace dimension theorem",
   "upload_type": "software",
   "creators": [
-    {"name": "Oltulu, Mehmet Akif", "affiliation": "Independent researcher, Istanbul", "orcid": "0009-0003-0928-0854"}
+    {
+      "name": "Oltulu, Mehmet Akif",
+      "affiliation": "Independent researcher, Istanbul",
+      "orcid": "0009-0003-0928-0854"
+    }
   ],
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.22730006", "relation": "isSupplementTo", "resource_type": "publication-preprint"}
+    {
+      "identifier": "10.5281/zenodo.22730006",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
   ],
-  "keywords": ["Weil explicit formula", "Riemann hypothesis", "prolate spheroidal wave functions", "silent subspace", "finite-sampling truncation"],
-  "license": "MIT",
+  "keywords": [
+    "Weil explicit formula",
+    "Riemann hypothesis",
+    "prolate spheroidal wave functions",
+    "silent subspace",
+    "finite-sampling truncation"
+  ],
+  "license": "polyform-noncommercial-1.0.0",
   "access_right": "open"
 }

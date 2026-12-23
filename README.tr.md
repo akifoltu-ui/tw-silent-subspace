@@ -96,3 +96,7 @@ v2 dosyalarının aksiyom denetimi: yalnız propext, Classical.choice ve Quot.so
 | `TwHaynsworth_v2_1.lean` | `TWHayn.B_symm`, `TWHayn.Q_lin_comb`, `TWHayn.neg_plane_of_two_dirs`, `TWHayn.no_second_neg_dir`: kutup deflasyonunun cebirsel çekirdeği; eylemsizlik indisi hipotezi açıkça taşınır | v2.4.0 |
 
 Bu dosyaların aksiyom denetimi: yalnız propext, Classical.choice ve Quot.sound; loglar `denetim/TwRank_v1_2_denetim.log`, `denetim/TwRankKarsiOrnek_v1_denetim.log`, `denetim/TwRankMinor_v1_3_denetim.log`, `denetim/TwDisconj_v2_3_denetim.log`, `denetim/TwHaynsworth_v2_1_denetim.log`. `TwFormal.lean`, Lake projesinin kütüphane köküdür.
+
+## Lisans
+
+PolyForm Noncommercial 1.0.0 (`LICENSE`). Ticari olmayan kullanım — araştırma, eğitim, kişisel ve kâr amacı gütmeyen çalışma — serbesttir. Ticari kullanım ayrı lisans gerektirir: Mehmet Akif Oltulu <Akifoltu@gmail.com>. Zenodo'daki makale de aynı lisanslıdır.

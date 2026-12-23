@@ -56,3 +56,7 @@ Example runs:
 ## Lean 4 formal verification
 
 All six results of the paper are machine-checked in Lean 4 / Mathlib, axiom audit clean, with negative controls. Versions 2.2.0-2.4.0 add the rank link, the minor criterion, the disconjugacy argument and the algebraic core of pole deflation. See [lean/README.md](lean/README.md).
+
+## License
+
+PolyForm Noncommercial License 1.0.0 (`LICENSE`). Noncommercial use — research, teaching, personal and non-profit work — is free. Commercial use requires a separate licence: Mehmet Akif Oltulu <Akifoltu@gmail.com>. The paper on Zenodo is under the same licence.
